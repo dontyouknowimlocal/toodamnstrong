@@ -256536,5 +256536,340 @@
                 "rating": 3.77
             }
         ]
+    },
+    {
+        "venue_id": 10373013,
+        "venue_name": "The Hive Craft Beer and Coffee Shop",
+        "date": "2026-12-12",
+        "abv_avg": 4.516666666666667,
+        "abv_max": 5.2,
+        "abv_min": 4.0,
+        "rating_avg": 3.7266666666666666,
+        "rating_max": 3.8,
+        "rating_min": 3.54,
+        "beers": [
+            {
+                "name": "Citra Triangle",
+                "style": "Pale Ale - American",
+                "abv": "5",
+                "brewery": "Mysterious Brewing Co.",
+                "brewery_url": "/MysteriousBrewingCompany",
+                "rating": 3.72
+            },
+            {
+                "name": "Mr Bamboo",
+                "style": "Stout - English",
+                "abv": "4",
+                "brewery": "Mysterious Brewing Co.",
+                "brewery_url": "/MysteriousBrewingCompany",
+                "rating": 3.75
+            },
+            {
+                "name": "Unit 6B",
+                "style": "Pale Ale - American",
+                "abv": "4.2",
+                "brewery": "Mysterious Brewing Co.",
+                "brewery_url": "/MysteriousBrewingCompany",
+                "rating": 3.76
+            },
+            {
+                "name": "Nexus",
+                "style": "Pale Ale - New England / Hazy",
+                "abv": "5.2",
+                "brewery": "Bearwood Brewing",
+                "brewery_url": "/BearwoodBrewing",
+                "rating": 3.79
+            },
+            {
+                "name": "Mandala",
+                "style": "IPA - New England / Hazy",
+                "abv": "4.2",
+                "brewery": "Mysterious Brewing Co.",
+                "brewery_url": "/MysteriousBrewingCompany",
+                "rating": 3.8
+            },
+            {
+                "name": "The Hive Pilsner",
+                "style": "Pilsner - Other",
+                "abv": "4.5",
+                "brewery": "The Hive Craft Beer & Coffee Shop",
+                "brewery_url": "/w/the-hive-craft-beer-coffee-shop/603713",
+                "rating": 3.54
+            }
+        ]
+    },
+    {
+        "venue_id": 1243580,
+        "venue_name": "Siren Craft Brew",
+        "date": "2026-12-12",
+        "abv_avg": 4.7727272727272725,
+        "abv_max": 6.5,
+        "abv_min": 0.5,
+        "rating_avg": 3.597272727272727,
+        "rating_max": 3.82,
+        "rating_min": 3.34,
+        "beers": [
+            {
+                "name": "1.\n                                                                Lumina",
+                "style": "IPA - Session",
+                "abv": "4.2",
+                "brewery": "Siren Craft Brew",
+                "brewery_url": "/SirenCraftBrew",
+                "rating": 3.59
+            },
+            {
+                "name": "2.\n                                                                Broken Dream",
+                "style": "Stout - Oatmeal",
+                "abv": "6.5",
+                "brewery": "Siren Craft Brew",
+                "brewery_url": "/SirenCraftBrew",
+                "rating": 3.82
+            },
+            {
+                "name": "3.\n                                                                Soundwave IPA",
+                "style": "IPA - American",
+                "abv": "5.6",
+                "brewery": "Siren Craft Brew",
+                "brewery_url": "/SirenCraftBrew",
+                "rating": 3.71
+            },
+            {
+                "name": "4.\n                                                                Suspended In Mistletoe (2026)",
+                "style": "Pale Ale - New England / Hazy",
+                "abv": "4",
+                "brewery": "Siren Craft Brew",
+                "brewery_url": "/SirenCraftBrew",
+                "rating": 3.59
+            },
+            {
+                "name": "5.\n                                                                Siren Pils",
+                "style": "Pilsner - Other",
+                "abv": "4.8",
+                "brewery": "Siren Craft Brew",
+                "brewery_url": "/SirenCraftBrew",
+                "rating": 3.34
+            },
+            {
+                "name": "6.\n                                                                Liquid Mistress",
+                "style": "IPA - Red",
+                "abv": "5.8",
+                "brewery": "Siren Craft Brew",
+                "brewery_url": "/SirenCraftBrew",
+                "rating": 3.64
+            },
+            {
+                "name": "7.\n                                                                Every Miracle Matters",
+                "style": "IPA - American",
+                "abv": "5.4",
+                "brewery": "Siren Craft Brew",
+                "brewery_url": "/SirenCraftBrew",
+                "rating": 3.64
+            },
+            {
+                "name": "8.\n                                                                Soundwave 0.5",
+                "style": "IPA - American",
+                "abv": "0.5",
+                "brewery": "Siren Craft Brew",
+                "brewery_url": "/SirenCraftBrew",
+                "rating": 3.35
+            },
+            {
+                "name": "9.\n                                                                Pachanga",
+                "style": "Lager - Mexican",
+                "abv": "5.5",
+                "brewery": "Siren Craft Brew",
+                "brewery_url": "/SirenCraftBrew",
+                "rating": 3.51
+            },
+            {
+                "name": "10.\n                                                                Happy Trails",
+                "style": "IPA - Other",
+                "abv": "6",
+                "brewery": "Siren Craft Brew",
+                "brewery_url": "/SirenCraftBrew",
+                "rating": 3.77
+            },
+            {
+                "name": "12.\n                                                                Fresh Apple",
+                "style": "Cider - Traditional / Apfelwein",
+                "abv": "4.2",
+                "brewery": "Red Fin Cider",
+                "brewery_url": "/Red_Fin_Cider",
+                "rating": 3.61
+            }
+        ]
+    },
+    {
+        "venue_id": 11716027,
+        "venue_name": "Two Flints Brewery",
+        "date": "2026-12-12",
+        "abv_avg": 5.025,
+        "abv_max": 13.0,
+        "abv_min": 0.3,
+        "rating_avg": 3.7815,
+        "rating_max": 4.37,
+        "rating_min": 3.13,
+        "beers": [
+            {
+                "name": "Helles",
+                "style": "Lager - Helles",
+                "abv": "4.5",
+                "brewery": "Two Flints",
+                "brewery_url": "/TwoFlintsBrewery",
+                "rating": 3.6
+            },
+            {
+                "name": "Never End",
+                "style": "Pale Ale - New England / Hazy",
+                "abv": "4.8",
+                "brewery": "Two Flints",
+                "brewery_url": "/TwoFlintsBrewery",
+                "rating": 3.79
+            },
+            {
+                "name": "Santiago",
+                "style": "Pale Ale - New England / Hazy",
+                "abv": "3.8",
+                "brewery": "Two Flints",
+                "brewery_url": "/TwoFlintsBrewery",
+                "rating": 3.69
+            },
+            {
+                "name": "Sonder",
+                "style": "Sour - Smoothie / Pastry",
+                "abv": "5",
+                "brewery": "Two Flints",
+                "brewery_url": "/TwoFlintsBrewery",
+                "rating": 4.1
+            },
+            {
+                "name": "Tilted",
+                "style": "Pale Ale - New Zealand",
+                "abv": "5.4",
+                "brewery": "Two Flints",
+                "brewery_url": "/TwoFlintsBrewery",
+                "rating": 3.99
+            },
+            {
+                "name": "Friend First",
+                "style": "Pale Ale - New England / Hazy",
+                "abv": "5.5",
+                "brewery": "Two Flints",
+                "brewery_url": "/TwoFlintsBrewery",
+                "rating": 3.84
+            },
+            {
+                "name": "Cast Off",
+                "style": "Pale Ale - New England / Hazy",
+                "abv": "5.5",
+                "brewery": "Two Flints",
+                "brewery_url": "/TwoFlintsBrewery",
+                "rating": 3.94
+            },
+            {
+                "name": "DDH Simcoe",
+                "style": "IPA - American",
+                "abv": "6",
+                "brewery": "Two Flints",
+                "brewery_url": "/TwoFlintsBrewery",
+                "rating": 3.76
+            },
+            {
+                "name": "Big Leo",
+                "style": "IPA - Imperial / Double New England / Hazy",
+                "abv": "8",
+                "brewery": "Two Flints",
+                "brewery_url": "/TwoFlintsBrewery",
+                "rating": 4.24
+            },
+            {
+                "name": "London Black",
+                "style": "Porter - English",
+                "abv": "4.4",
+                "brewery": "Anspach & Hobday",
+                "brewery_url": "/AnspachHobday",
+                "rating": 3.72
+            },
+            {
+                "name": "Star Fall",
+                "style": "Stout - Imperial / Double Coffee",
+                "abv": "11",
+                "brewery": "Two Flints",
+                "brewery_url": "/TwoFlintsBrewery",
+                "rating": 4.25
+            },
+            {
+                "name": "Still Fold",
+                "style": "Stout - Imperial / Double",
+                "abv": "13",
+                "brewery": "Two Flints",
+                "brewery_url": "/TwoFlintsBrewery",
+                "rating": 4.37
+            },
+            {
+                "name": "Pilot",
+                "style": "Cider - Traditional / Apfelwein",
+                "abv": "4.8",
+                "brewery": "Ascension Cider",
+                "brewery_url": "/AscensionCiderCo",
+                "rating": 3.75
+            },
+            {
+                "name": "Mothership",
+                "style": "Cider - Traditional / Apfelwein",
+                "abv": "6",
+                "brewery": "Ascension Cider",
+                "brewery_url": "/AscensionCiderCo",
+                "rating": 3.68
+            },
+            {
+                "name": "Dance Commander",
+                "style": "Cider - Other Fruit",
+                "abv": "3.4",
+                "brewery": "Ascension Cider",
+                "brewery_url": "/AscensionCiderCo",
+                "rating": 3.79
+            },
+            {
+                "name": "Tomorrow",
+                "style": "Lager - Helles",
+                "abv": "0.5",
+                "brewery": "Wiper And True",
+                "brewery_url": "/WiperAndTrue",
+                "rating": 3.23
+            },
+            {
+                "name": "Bud Lime",
+                "style": "Shandy / Radler",
+                "abv": "0.3",
+                "brewery": "Bud\u011bjovick\u00fd Budvar",
+                "brewery_url": "/BudjovickBudvar",
+                "rating": 3.13
+            },
+            {
+                "name": "Sonoma AF",
+                "style": "Pale Ale - New England / Hazy",
+                "abv": "0.5",
+                "brewery": "Track Brewing Company",
+                "brewery_url": "/trackbrewingco",
+                "rating": 3.59
+            },
+            {
+                "name": "Homegrown",
+                "style": "Lager - Helles",
+                "abv": "4",
+                "brewery": "Wiper And True",
+                "brewery_url": "/WiperAndTrue",
+                "rating": 3.4
+            },
+            {
+                "name": "From Above",
+                "style": "Pale Ale - New England / Hazy",
+                "abv": "4.1",
+                "brewery": "Track Brewing Company",
+                "brewery_url": "/trackbrewingco",
+                "rating": 3.77
+            }
+        ]
     }
 ]
